@@ -1,0 +1,54 @@
+cff-version: 1.2.0
+title: "SHOC: Structural High-pass Offset Correction"
+message: >-
+  If you use SHOC image alignment in work you publish, please cite it using
+  the metadata in this file.
+type: software
+
+authors:
+  - given-names: Joseph
+    family-names: Irvin
+    affiliation: University of Rochester
+    orcid: https://orcid.org/0009-0005-5943-8167
+
+abstract: >-
+  SHOC image alignment (Structural High-pass Offset Correction) aligns
+  the channels of fluorescence microscopy images to one reference channel,
+  and corrects the drift of a time series, every frame to frame 1. It works
+  on flat images, z stacks, time series and z stacks over time. By default
+  each channel moves by whole pixels and is never resampled, its leftover
+  sub-pixel offset recorded. Align to decimal resamples the moved channels
+  by Bicubic interpolation, for display and tracking, with a sampling
+  calculator that reads each image's metadata. It is FluoroMAP's channel
+  alignment as a Fiji plugin of its own. A random offset, as when the turret switches
+  filter cubes, is measured on each image; a deterministic offset, as through
+  one multiband cube, is calculated once on a reference sample and applied.
+  For one image judged from pictures or for every image of an experiment
+  judged across them.
+
+license: GPL-3.0-or-later
+
+keywords:
+  - fluorescence microscopy
+  - channel registration
+  - chromatic shift
+  - drift correction
+  - image analysis
+  - ImageJ
+  - Fiji
+
+version: 1.0.0
+
+# FluoroMAP, whose alignment this is. The two cite each other
+references:
+  - type: software
+    title: FluoroMAP
+    authors:
+      - given-names: Joseph
+        family-names: Irvin
+        affiliation: University of Rochester
+        orcid: https://orcid.org/0009-0005-5943-8167
+    doi: 10.5281/zenodo.25755005
+    repository-code: https://github.com/jirvin-PhD/FluoroMAP
+
+doi: 10.5281/zenodo.25756899
